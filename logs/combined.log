@@ -1,0 +1,93 @@
+{"level":"info","message":"POST /api/diaries","timestamp":"2026-01-22T14:16:37.061Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-22T14:18:06.193Z"}
+{"level":"error","message":"Error: Duplicate entry '24s720h0659@sonline20.sen.go.kr' for key 'users.email'\n    at PromisePool.query (C:\\Users\\SAMSUNG\\OneDrive\\Desktop\\nodee\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n    at Object.createUser (C:\\Users\\SAMSUNG\\OneDrive\\Desktop\\nodee\\src\\services\\userService.js:26:33)\n    at async signup (C:\\Users\\SAMSUNG\\OneDrive\\Desktop\\nodee\\src\\controllers\\userController.js:24:7)","timestamp":"2026-01-22T14:18:19.778Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-22T14:19:41.526Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-22T14:21:53.027Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-22T14:31:22.002Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-22T14:35:57.007Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-22T14:39:28.525Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-23T01:03:04.809Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-23T01:24:04.880Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-23T01:24:59.433Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-23T01:27:28.276Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-23T01:35:30.579Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-23T01:39:58.407Z"}
+{"level":"info","message":"","timestamp":"2026-01-23T01:47:35.907Z"}
+{"level":"info","message":"server is run","timestamp":"2026-01-23T01:47:40.912Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:47:57.620Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:48:02.715Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:48:12.510Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:48:23.065Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:53:35.395Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:53:45.565Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:53:47.904Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:55:20.360Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:55:54.372Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:56:05.858Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:56:12.794Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:56:19.505Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:56:28.845Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:56:33.107Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:56:42.363Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:56:50.011Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:56:58.872Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-23T01:56:59.382Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:57:12.072Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:58:14.318Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T01:59:28.594Z"}
+{"level":"info","message":"GET /unknown","timestamp":"2026-01-23T02:00:56.624Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:02:58.724Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:01.049Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:04.867Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:09.838Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:18.010Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:32.399Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:34.344Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:39.048Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:43.891Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:46.666Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:49.142Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:51.255Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:03:54.886Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:01.651Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:03.816Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:06.656Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:09.170Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:11.839Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:15.731Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:18.193Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:21.967Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:24.813Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:29.027Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:32.646Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:39.204Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:41.924Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:46.609Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:51.118Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:04:58.057Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:05:00.562Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:05:15.885Z"}
+{"level":"info","message":"GET /unknown","timestamp":"2026-01-23T02:05:21.424Z"}
+{"level":"info","message":"POST /singup","timestamp":"2026-01-23T02:05:21.542Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:06:24.601Z"}
+{"level":"info","message":"GET /unknown","timestamp":"2026-01-23T02:06:36.749Z"}
+{"level":"info","message":"POST /singup","timestamp":"2026-01-23T02:06:36.889Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:06:56.080Z"}
+{"level":"info","message":"GET /unknown","timestamp":"2026-01-23T02:07:03.804Z"}
+{"level":"info","message":"POST /users/singup","timestamp":"2026-01-23T02:07:03.896Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:11:13.456Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:11:16.884Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:11:28.475Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:11:37.677Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:11:55.942Z"}
+{"level":"info","message":"server is running on http://localhost:3000","timestamp":"2026-01-23T02:11:58.282Z"}
+{"level":"info","message":"GET /unknown","timestamp":"2026-01-23T02:12:04.731Z"}
+{"level":"info","message":"POST /diaries","timestamp":"2026-01-23T02:29:17.359Z"}
+{"level":"info","message":"POST /api/album/upload","timestamp":"2026-01-23T05:24:30.122Z"}
+{"level":"info","message":"POST /api/album/upload","timestamp":"2026-01-23T05:26:43.761Z"}
+{"level":"info","message":"POST /api/album/upload","timestamp":"2026-01-23T05:27:02.808Z"}
+{"level":"info","message":"POST /api/album/upload","timestamp":"2026-01-23T05:27:39.525Z"}
+{"level":"info","message":"POST /api/album/upload","timestamp":"2026-01-23T05:27:45.931Z"}
+{"level":"info","message":"POST /api/album/upload","timestamp":"2026-01-23T05:28:01.130Z"}
+{"level":"info","message":"POST /api/album/upload","timestamp":"2026-01-23T05:28:34.879Z"}
+{"level":"info","message":"GET /","timestamp":"2026-01-23T06:59:45.365Z"}
