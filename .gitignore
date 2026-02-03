@@ -7,3 +7,6 @@ gcp-key.json
 *.json 
 gcp-key.json 
 .env 
+gcp-key.json 
+*.json 
+.env 
